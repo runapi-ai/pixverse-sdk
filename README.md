@@ -24,7 +24,7 @@
 
 Use PixVerse V6 through RunAPI from JavaScript, Python, Ruby, Go, Java, or PHP. The SDK exposes five asynchronous resources: `textToVideo`, `imageToVideo`, `editVideo`, `transitionVideo`, and `extendVideo`.
 
-Model details and pricing: https://runapi.ai/models/pixverse/pixverse-v6
+Model details and pricing: https://runapi.ai/models/pixverse
 
 ## Install
 

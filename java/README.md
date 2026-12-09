@@ -20,4 +20,4 @@ Maven:
 </dependency>
 ```
 
-Model details and pricing: https://runapi.ai/models/pixverse/pixverse-v6
+Model details and pricing: https://runapi.ai/models/pixverse
